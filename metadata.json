@@ -1,0 +1,6 @@
+{
+  "name": "Horizon Drift",
+  "description": "An endless 3D arcade incremental driving game with procedural curved highways, collectible stars, and vehicle upgrades.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
